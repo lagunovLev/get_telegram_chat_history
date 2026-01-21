@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Project specific
+# Contains sensitive session data and API keys
+data/
+
+# Telethon session files (if any are created outside of data/)
+*.session
+*.session-journal
+
+# Environment variables
+.env
