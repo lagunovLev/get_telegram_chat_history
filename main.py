@@ -134,6 +134,7 @@ def main():
     with client:
         print(f"\nFetching messages from {target}...")
         print(f"Range: {start_date} -> {end_date}")
+        print("Output Format: Sender: Message")
         print("-" * 50)
 
         try:
@@ -160,7 +161,7 @@ def main():
                 msg_content = message.text or "[Non-text content]"
                 
                 # Simple clean output
-                print(f"[{msg_date}] {sender_name}: {msg_content}")
+                print(f"{sender_name}: {msg_content}")
                 message_count += 1
                 
             print("-" * 50)
